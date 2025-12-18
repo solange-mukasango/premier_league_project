@@ -1,0 +1,48 @@
+                  -> Code Comments
+
+Comments were added throughout the code to clearly explain the purpose and logic of each major section.
+ These comments describe the functionality of classes, methods, database operations, input validation, 
+and GUI event handling to improve readability and understanding.
+
+                    -> Object-Oriented Design and Exception Handling
+
+The system was designed using object-oriented programming (OOP) principles:
+
+Encapsulation was applied by grouping related data and methods within classes such as Fan, FanService, and DBConnection.
+
+Abstraction was achieved by separating the user interface, business logic, and database access into different packages.
+
+Polymorphism was applied through method usage and object interaction across different classes.
+
+Exception handling was implemented using try-catch blocks to handle:
+
+Invalid numeric input for goals
+
+Negative goal values
+
+Database connection and SQL errors
+
+
+                    -> External Libraries
+
+The MariaDB JDBC connector was used as an external library to enable communication between the Java application and the MariaDB database. The connector was added to the project libraries and properly referenced to establish database connections.
+
+                     -> Code Structure and Readability
+
+The code is well-structured and organized into packages (model, service, db, and ui) to improve maintainability. Java naming conventions were followed, and meaningful variable and method names were used to enhance code clarity and readability.
+
+                     ->Testing
+
+The program was thoroughly tested using different scenarios, including:
+
+Valid and invalid numeric inputs
+
+Negative goal values
+
+Empty fields
+
+Successful and failed database operations
+
+                  ->Originality
+
+This project was developed with original logic and implementation. No plagiarism was involved, and all concepts were applied based on personal understanding of Java programming principles.
